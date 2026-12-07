@@ -1,0 +1,26 @@
+# Dataset
+data/
+Videos/
+*.avi
+FileList.csv
+VolumeTracings.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Model checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
