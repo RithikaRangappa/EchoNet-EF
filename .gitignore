@@ -1,26 +1,83 @@
-# Dataset
+
+# ==============================
+# Dataset — keep private
+# ==============================
+
 data/
 Videos/
 *.avi
 FileList.csv
 VolumeTracings.csv
 
-# Python
-__pycache__/
-*.py[cod]
+# ==============================
+# Python environments and cache
+# ==============================
+
 .venv/
 venv/
+env/
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
 
-# Model checkpoints
+# ==============================
+# Model checkpoints — keep local
+# ==============================
+
 *.pth
 *.pt
 *.ckpt
+*.onnx
 
+# ==============================
 # Jupyter
+# ==============================
+
 .ipynb_checkpoints/
 
+# ==============================
 # macOS
+# ==============================
+
 .DS_Store
 
-# Environment variables
+# ==============================
+# Secrets and environment files
+# ==============================
+
 .env
+.env.*
+!.env.example
+
+# ==============================
+# IDE and editor files
+# ==============================
+
+.vscode/
+.idea/
+
+# ==============================
+# Logs and temporary files
+# ==============================
+
+*.log
+*.tmp
+*.bak
+# Per-video prediction outputs — retain locally
+*_test_predictions.csv
+resnet18_detailed_predictions.csv
+resnet18_worst_predictions.csv
+# Environment files
+.env.*
+!.env.example
+
+# Private video-level outputs
+*_test_predictions.csv
+*_detailed_predictions.csv
+*_worst_predictions.csv
+
+# Editor and test files
+.pytest_cache/
+.vscode/
